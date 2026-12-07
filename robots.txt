@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://baselayman12.github.io/level-up-with-cap-h/sitemap.xml
